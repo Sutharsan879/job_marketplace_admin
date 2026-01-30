@@ -1,0 +1,17 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Flutter
+.dart_tool/
+build/
+pubspec.lock
+
+# Environment files
+.env
+.env.local
+
+# OS files
+.DS_Store
+
